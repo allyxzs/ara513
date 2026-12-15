@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo do ARA 513 — lacre de cera e caneta-tinteiro">
+<rect width="240" height="240" rx="28" fill="#5a3a22"/>
+<rect x="34" y="26" width="150" height="188" rx="4" fill="#fdf8ec" transform="rotate(-3 109 120)"/>
+<g stroke="#c9b48a" stroke-width="3" stroke-linecap="round">
+<line x1="56" y1="66" x2="158" y2="58"/>
+<line x1="57" y1="92" x2="159" y2="84"/>
+<line x1="58" y1="118" x2="140" y2="111"/>
+</g>
+<path d="M58 168 q18 -22 30 -4 q10 15 26 2 q14 -12 30 0" fill="none" stroke="#1d2f5e" stroke-width="4" stroke-linecap="round"/>
+<line x1="56" y1="184" x2="160" y2="178" stroke="#2b2118" stroke-width="2"/>
+<circle cx="172" cy="176" r="40" fill="#9e2b25"/>
+<circle cx="172" cy="176" r="31" fill="none" stroke="#c65a4e" stroke-width="3"/>
+<text x="172" y="188" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#fdf8ec">513</text>
+<g transform="rotate(38 196 74)">
+<rect x="188" y="14" width="15" height="96" rx="7" fill="#26303c"/>
+<rect x="188" y="14" width="15" height="12" fill="#b08a3c"/>
+<path d="M188 110 L195 140 L203 110 Z" fill="#d9b45c"/>
+</g>
+</svg>

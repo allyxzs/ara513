@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Contratos da demo do ARA 513 por valor mensal e vencimento">
+<rect width="820" height="460" fill="#5a3a22"/>
+<rect x="34" y="26" width="752" height="408" rx="4" fill="#fdf8ec"/>
+<text x="64" y="70" font-family="Georgia,serif" font-size="26" fill="#2b2118">ARA 513 — Contratos Comerciais</text>
+<text x="64" y="96" font-family="Georgia,serif" font-size="14" fill="#7a6a55">Valor mensal por contrato, em ordem de vencimento · referência 2026-12-15 · dados fictícios</text>
+<text x="64" y="143" font-family="Georgia,serif" font-size="15" fill="#2b2118">Distribuição regional</text>
+<rect x="300" y="130" width="330" height="16" rx="3" fill="#eadfc6"/>
+<rect x="300" y="130" width="200" height="16" rx="3" fill="#9e2b25"/>
+<text x="642" y="143" font-family="Georgia,serif" font-size="13" fill="#9e2b25">R$ 7.300,00 · vencido (-15 d)</text>
+<text x="64" y="189" font-family="Georgia,serif" font-size="15" fill="#2b2118">Suporte de TI</text>
+<rect x="300" y="176" width="330" height="16" rx="3" fill="#eadfc6"/>
+<rect x="300" y="176" width="65" height="16" rx="3" fill="#b07d2b"/>
+<text x="642" y="189" font-family="Georgia,serif" font-size="13" fill="#b07d2b">R$ 2.390,00 · vence em breve (+5 d)</text>
+<text x="64" y="235" font-family="Georgia,serif" font-size="15" fill="#2b2118">Fornecimento de embalagens</text>
+<rect x="300" y="222" width="330" height="16" rx="3" fill="#eadfc6"/>
+<rect x="300" y="222" width="133" height="16" rx="3" fill="#b07d2b"/>
+<text x="642" y="235" font-family="Georgia,serif" font-size="13" fill="#b07d2b">R$ 4.850,00 · vence em breve (+25 d)</text>
+<text x="64" y="281" font-family="Georgia,serif" font-size="15" fill="#2b2118">Consultoria contábil</text>
+<rect x="300" y="268" width="330" height="16" rx="3" fill="#eadfc6"/>
+<rect x="300" y="268" width="49" height="16" rx="3" fill="#2e6b46"/>
+<text x="642" y="281" font-family="Georgia,serif" font-size="13" fill="#2e6b46">R$ 1.800,00 · vigente (+106 d)</text>
+<text x="64" y="327" font-family="Georgia,serif" font-size="15" fill="#2b2118">Locação do galpão</text>
+<rect x="300" y="314" width="330" height="16" rx="3" fill="#eadfc6"/>
+<rect x="300" y="314" width="330" height="16" rx="3" fill="#2e6b46"/>
+<text x="642" y="327" font-family="Georgia,serif" font-size="13" fill="#2e6b46">R$ 12.000,00 · vigente (+197 d)</text>
+<text x="64" y="384" font-family="Georgia,serif" font-size="15" fill="#2b2118">Valor mensal ativo: R$ 21.040,00 · 10 cláusulas-chave registradas</text>
+<circle cx="712" cy="386" r="34" fill="#9e2b25"/>
+<circle cx="712" cy="386" r="26" fill="none" stroke="#c65a4e" stroke-width="2"/>
+<text x="712" y="394" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#fdf8ec">513</text>
+<text x="64" y="420" font-family="Georgia,serif" font-size="12" fill="#8a7a5c">Não é assessoria jurídica. Gráfico gerado pelo próprio ARA 513 (comando grafico).</text>
+</svg>
